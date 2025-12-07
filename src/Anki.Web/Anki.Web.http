@@ -1,0 +1,6 @@
+@Anki.Web_HostAddress = http://localhost:5005
+
+GET {{Anki.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
